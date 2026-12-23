@@ -1,0 +1,99 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2304 >>
+stream
+BT
+/F1 20 Tf
+50 750 Td
+(GILBERT IRUMVA) Tj
+0 -18 Td
+/F1 11 Tf
+(Full-Stack Software Engineer | Nairobi, Kenya | gilbertirumva25@gmail.com | +254 757 003 887) Tj
+0 -25 Td
+/F1 13 Tf
+(PROFESSIONAL SUMMARY) Tj
+0 -16 Td
+/F1 10 Tf
+(Results-driven Full-Stack Engineer with 3+ years experience engineering web apps using Next.js, React, Node.js, and MongoDB.) Tj
+0 -14 Td
+(Active OpenGates community lead since 2024, mentoring emerging engineers and guided by Amala transformative education values.) Tj
+0 -24 Td
+/F1 13 Tf
+(CORE COMPETENCIES & TECHNICAL SKILLS) Tj
+0 -16 Td
+/F1 10 Tf
+(Frontend: Next.js 15, React 19, TypeScript, Tailwind CSS, Responsive Design, Web Accessibility (WCAG)) Tj
+0 -14 Td
+(Backend & Cloud: Node.js, Express, RESTful APIs, Next.js Serverless Routes, JWT/OAuth, Resend Email API) Tj
+0 -14 Td
+(Databases & DevOps: MongoDB, Mongoose, AWS S3/Cloudflare R2, Docker, Git/GitHub, CI/CD, Vercel) Tj
+0 -24 Td
+/F1 13 Tf
+(KEY PROJECTS & ARCHITECTURE) Tj
+0 -16 Td
+/F1 11 Tf
+(ScholarshipZone - Full-Stack Scholarship Discovery & Review Platform) Tj
+0 -14 Td
+/F1 10 Tf
+(- Built multi-parameter search, secure JWT/OAuth auth, and admin review dashboard with document verification.) Tj
+0 -16 Td
+/F1 11 Tf
+(Automated Reporting Pipeline - Analytics & Worker Pipeline) Tj
+0 -14 Td
+/F1 10 Tf
+(- Scheduled cron workers aggregating marketing metrics and generating automated executive summaries.) Tj
+0 -16 Td
+/F1 11 Tf
+(M-Pesa Daraja Payment Microservice - Fintech Integration) Tj
+0 -14 Td
+/F1 10 Tf
+(- Idempotent STK Push gateway with asynchronous webhooks and transaction status verification.) Tj
+0 -24 Td
+/F1 13 Tf
+(WORK EXPERIENCE) Tj
+0 -16 Td
+/F1 11 Tf
+(Full-Stack Software Developer | Independent & Product Teams | 2024 - Present) Tj
+0 -14 Td
+/F1 10 Tf
+(- Engineered full-stack web applications and SaaS platforms for founders and clients across East Africa & remote.) Tj
+0 -16 Td
+/F1 11 Tf
+(Community Lead & Technical Organizer | OpenGates | 2024 - Present) Tj
+0 -14 Td
+/F1 10 Tf
+(- Leading practical workshops on web development, clean architecture, and modern DevOps deployment pipelines.) Tj
+0 -16 Td
+/F1 11 Tf
+(Frontend Engineer | Digital Product Team | 2023) Tj
+0 -14 Td
+/F1 10 Tf
+(- Engineered accessible, high-performance UI components with React, Tailwind CSS, and REST API integrations.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002597 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2667
+%%EOF

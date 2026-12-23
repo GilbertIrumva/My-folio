@@ -3,13 +3,13 @@ import "../../styles/Testimonial.css";
 const testimonials = [
   {
     name: "Ramazani Mwemedi",
-    role: "Co-founder and CEO of Opengates, a platform empowering youth through scalable and secure technologies.",
+    role: "CEO of Opengates, a platform empowering youth through scalable and secure technologies.",
     avatar: "/images/Rama.jpg",
     quote:
       "Gilbert delivered our platform ahead of schedule with exceptional polish. His attention to UX detail is rare and refreshing.",
   },
   {
-    name: "Fazili Ndarabu Nathanael",
+    name: "Fazili Ndarabu",
     role: "FabLab Manager | STEM & Social Innovation Advocate",
     avatar: "/images/Fazili.jpg",
     quote:

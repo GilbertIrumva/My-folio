@@ -1,4 +1,5 @@
 import "../../styles/Projects.css";
+import { motion } from 'framer-motion';
 
 const projects = [
   {
@@ -55,7 +56,14 @@ const Projects = () => {
 
       <div className="projects-grid">
         {projects.map((project) => (
-          <article key={project.title} className="project-card">
+          <motion.article
+            key={project.title}
+            className="project-card"
+            initial={{ x: -50, opacity: 0 }}
+            animate={{ x: 0, opacity: 1 }}
+            transition={{ duration: 0.5 }}
+            whileHover={{ scale: 1.05 }}
+          >
             <img
               src={project.image}
               loading="lazy"

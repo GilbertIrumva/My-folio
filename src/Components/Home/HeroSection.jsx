@@ -1,8 +1,35 @@
+import { useEffect, useState } from "react";
 import "../../styles/HeroSection.css";
 
+const images = [
+  "/images/home sliding/1789286131111.jpg",
+  "/images/home sliding/IMG-20260609-WA0004-1-1.jpg",
+  "/images/home sliding/IMG_20260912_141040.jpg",
+  "/images/home sliding/IMG-20260929-WA0002.jpg",
+  "/images/home sliding/IMG-20250524-WA0004.jpg",
+];
+
 const HeroSection = () => {
+  const [currentIndex, setCurrentIndex] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentIndex((prevIndex) => (prevIndex + 1) % images.length);
+    }, 3000);
+    return () => clearInterval(interval);
+  }, []);
+
   return (
     <section id="herosection" className="hero-section">
+      <div className="hero-section-img hero-reveal-photo">
+        <img
+          src={images[currentIndex]}
+          loading="eager"
+          decoding="async"
+          alt={`Sliding home image ${currentIndex + 1}`}
+        />
+      </div>
+
       <div className="hero-section-content-box hero-reveal-copy">
         <div className="hero-section-content">
           <p className="section-title">Hey, I&apos;m Gilbert</p>
@@ -26,15 +53,6 @@ const HeroSection = () => {
             Get In Touch
           </button>
         </a>
-      </div>
-
-      <div className="hero-section-img hero-reveal-photo">
-        <img
-          src="/webdev.jpg"
-          loading="eager"
-          decoding="async"
-          alt="Portrait of Gilbert working in a studio setup"
-        />
       </div>
     </section>
   );

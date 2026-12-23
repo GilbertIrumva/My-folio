@@ -1,105 +1,68 @@
-# My-folio
+# Gilbert Irumva — Full-Stack Portfolio
 
-Modern portfolio project built with React + Vite, now configured with an Express backend that stores contact messages in MongoDB and sends inbox notifications via Gmail.
+Modern, high-performance personal portfolio and case-study platform built with **Next.js 15 (App Router)**, **React 19**, and **Tailwind CSS**, optimized for zero-maintenance deployment on **Vercel**.
 
-## Tech Stack
+## 🚀 Key Features
 
-- Frontend: React, Vite, CSS
-- Backend: Express, MongoDB (Mongoose), Nodemailer, dotenv
-- Tooling: ESLint, nodemon, concurrently
+- **Next.js 15 App Router**: Server-rendered layouts, metadata API, and fast serverless edge execution.
+- **Richer Case Studies**: Comprehensive breakdowns of problems, system architectures, key features, and measurable business outcomes.
+- **Vercel Serverless Contact API (`/api/contact`)**: Automated email delivery to Gmail via the **Resend API**, with input validation and graceful fallback.
+- **Tailwind CSS Design System**: Custom dark palette, glassmorphism cards, micro-interactions, and responsive layouts.
+- **100% SEO Ready**: OpenGraph social preview tags, semantic HTML5, and accessible ARIA attributes.
+- **Complete Profile Depth**: Experience timeline, skills matrix, client testimonials with real photos, services, and downloadable resume.
 
-## Project Structure
+---
 
-- `src/`: Frontend React app
-- `server/`: Backend API (`/api/health`, `/api/contact`)
-- `.env.example`: Environment variable template
+## 🛠️ Tech Stack
 
-## Quick Start
+- **Framework**: Next.js 15 (App Router)
+- **Library**: React 19
+- **Styling**: Tailwind CSS, PostCSS, Autoprefixer
+- **Icons**: Lucide React
+- **Email Delivery**: Resend REST API
+- **Deployment & Hosting**: Vercel
 
-1. Install frontend dependencies:
+---
 
-	```bash
-	npm install
-	```
+## 💻 Local Development
 
-2. Install backend dependencies:
+1. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-	```bash
-	cd server
-	npm install
-	cd ..
-	```
+2. **Configure environment variables (optional for local testing):**
+   ```bash
+   cp .env.example .env.local
+   ```
+   Add your `RESEND_API_KEY` from [Resend](https://resend.com). *(If omitted, contact submissions run in mock mode so you can test seamlessly).*
 
-3. Create your env file:
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-	```bash
-	cp .env.example .env
-	```
+4. **Build for production:**
+   ```bash
+   npm run build
+   ```
 
-4. Run frontend + backend together:
+---
 
-	```bash
-	npm run dev:full
-	```
+## 🌐 Deploy to Vercel (One-Click)
 
-Frontend runs on `http://localhost:5173` and backend runs on `http://localhost:5000`.
+1. Push this repository to **GitHub**:
+   ```bash
+   git add .
+   git commit -m "Rebuild portfolio with Next.js 15, Tailwind CSS & Vercel serverless API"
+   git push origin main
+   ```
 
-## Available Scripts
-
-- `npm run dev`: Start frontend only
-- `npm run dev:full`: Start frontend and backend together
-- `npm run build`: Create production frontend build
-- `npm run preview`: Preview production frontend build
-- `npm run lint`: Run ESLint
-
-Backend scripts (run inside `server/`):
-
-- `npm run dev`: Start backend with auto-reload
-- `npm start`: Start backend
-
-## API Endpoints
-
-- `GET /api/health`: Health check + MongoDB/email readiness
-- `POST /api/contact`: Accepts `{ name, email, message }`, sends it to your Gmail inbox first, and stores it in MongoDB when available
-
-## Environment Variables
-
-- `PORT`: Backend port (default `5000`)
-- `VITE_API_BASE_URL`: Optional frontend API base URL for production deployments
-- `MONGODB_URI`: MongoDB connection string
-- `GMAIL_USER`: Gmail sender account (for example `you@gmail.com`)
-- `GMAIL_APP_PASSWORD`: Gmail App Password (required when 2FA is enabled)
-- `CONTACT_RECEIVER_EMAIL`: Inbox that should receive contact notifications
-
-## Gmail Setup Notes
-
-- Enable 2-Step Verification on your Google account.
-- Generate an App Password from Google Account > Security > App passwords.
-- Put that generated password into `GMAIL_APP_PASSWORD`.
-
-## Deploy To Render
-
-This repo is configured to deploy as a single Render web service using [render.yaml](render.yaml).
-
-### What gets deployed
-
-- Render builds the Vite frontend into `dist/`
-- The Express backend serves that built frontend and handles `/api/*`
-- Contact form submissions continue to use MongoDB + Gmail
-
-### Render setup
-
-1. Push this repository to GitHub.
-2. In Render, create a new Blueprint and select this repo.
-3. Render will detect [render.yaml](render.yaml).
-4. Provide these required secret environment variables during setup:
-	- `MONGODB_URI`
-	- `GMAIL_USER`
-	- `GMAIL_APP_PASSWORD`
-	- `CONTACT_RECEIVER_EMAIL`
-
-### Render commands
-
-- Build command: `npm install && npm --prefix server install && npm run build`
-- Start command: `npm --prefix server start`
-- Health check path: `/api/health`
+2. Log into [vercel.com](https://vercel.com) and click **"Add New Project"**.
+3. Import this GitHub repository (`My-folio`).
+4. Under **Environment Variables**, add:
+   - `RESEND_API_KEY`: Your key from [Resend](https://resend.com)
+   - `CONTACT_RECEIVER_EMAIL`: `gilbertirumva25@gmail.com`
+   - `RESEND_FROM_EMAIL`: `onboarding@resend.dev` (or your custom domain)
+5. Click **Deploy**. Vercel will automatically build and publish your Next.js site with a global CDN and serverless API endpoints!
